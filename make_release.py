@@ -8,7 +8,7 @@ notes = sys.argv[3:] or ["Bug fixes and improvements"]
 ver = re.search(r"v(\d+\.\d+\.\d+)", os.path.basename(rbz)).group(1)
 data = open(rbz, "rb").read()
 os.makedirs(os.path.join(repo, "releases"), exist_ok=True)
-name = f"Kitchen_Maker_v{ver}.rbz"
+name = f"Kusina_v{ver}.rbz"
 shutil.copy(rbz, os.path.join(repo, "releases", name))
 info = {
     "version": ver,
