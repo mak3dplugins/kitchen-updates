@@ -17,7 +17,7 @@ info = {
     "rbz": f"https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/{name}",
     "sha256": hashlib.sha256(data).hexdigest(),
     "size": len(data),
-    "page": "https://mak3dplugins.gumroad.com/l/mak3dkitchen",
+    "page": "https://mak3dplugins.gumroad.com/l/kusina",
 }
 json.dump(info, open(os.path.join(repo, "version.json"), "w"), indent=2)
 print(json.dumps(info, indent=2))
