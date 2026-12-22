@@ -1,6 +1,19 @@
 {
-  "version": "0.0.0",
+  "version": "1.17.3",
   "min_sketchup": 22,
-  "notes": {"en": ["No public release yet"]},
+  "notes": {
+    "en": [
+      "New Kusina look and icon",
+      "Drag door styles onto the sink, range, oven tower, pantry, microwave and hood",
+      "Add cabinets between others, or with + Add left / + Add right",
+      "Hood raised 100 mm with an exhaust fan model",
+      "Uppers line up with the fridge and tall cabinets",
+      "Dark popups and matching light theme",
+      "Encrypted, signed release"
+    ]
+  },
+  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.17.3.rbz",
+  "sha256": "5949385dc8f24346156ca4892b2ef41c80866f5980ac97b59867a5aa9f0a81dc",
+  "size": 569622,
   "page": "https://mak3dplugins.gumroad.com/l/kusina"
 }
