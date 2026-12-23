@@ -1,18 +1,14 @@
 {
-  "version": "1.18.0",
+  "version": "1.18.1",
   "min_sketchup": 22,
   "notes": {
     "en": [
-      "Kitchen styles in one click: Modern (free), Scandinavian, Japandi, Classic, Farmhouse, Industrial, Luxury (PRO)",
-      "New looks: fluted and raised-panel doors, Gola handleless, black aluminum glass frames, crown molding, LED, apron sink",
-      "Board type: pre-laminated, plywood + HPL laminate, raw; carcass colors and laminate sheets in the report",
-      "Equalize cabinets, editable heights, waterfall flush with uppers, cabinet front switch",
-      "CNC: DXF now opens in Fusion, separate CNC part gap",
-      "New toolbar with tutorial and dimensions on/off"
+      "Backsplash area (m\u00b2) now shows in the Shop Report quotation, also for kitchens you already made.",
+      "Kusina messages after Check for updates and after an update no longer open as a blank white window."
     ]
   },
-  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.18.0.rbz",
-  "sha256": "6bb90f508d3d5e782b05121dff728ed67ea87f7fe5dd2563095ba589957f011f",
-  "size": 645183,
+  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.18.1.rbz",
+  "sha256": "3693f1635f6ffa9032c761023a2a1cd8c7194c5c65a4444a5b05fd2ac1a3de60",
+  "size": 646319,
   "page": "https://mak3dplugins.gumroad.com/l/kusina"
 }
