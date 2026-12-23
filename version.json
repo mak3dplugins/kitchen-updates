@@ -1,14 +1,14 @@
 {
-  "version": "1.18.1",
+  "version": "1.19.0",
   "min_sketchup": 22,
   "notes": {
     "en": [
-      "Backsplash area (m\u00b2) now shows in the Shop Report quotation, also for kitchens you already made.",
-      "Kusina messages after Check for updates and after an update no longer open as a blank white window."
+      "Interactive tutorial with Show me demos for Straight, L and U kitchens; labeled Undo/Redo and navigation help at the lower left",
+      "Filler option in Door opening, Shop Report name, board thickness presets and custom size, easier countertop and handle selection, cabinet list no longer jumps"
     ]
   },
-  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.18.1.rbz",
-  "sha256": "3693f1635f6ffa9032c761023a2a1cd8c7194c5c65a4444a5b05fd2ac1a3de60",
-  "size": 646319,
+  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.19.0.rbz",
+  "sha256": "0bfbdfb997e9838be58ed8711864364b4d935af42426f21d3f9fffa0372b7ff3",
+  "size": 654278,
   "page": "https://mak3dplugins.gumroad.com/l/kusina"
 }
