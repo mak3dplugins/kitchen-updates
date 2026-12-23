@@ -1,14 +1,14 @@
 {
-  "version": "1.19.0",
+  "version": "1.20.0",
   "min_sketchup": 22,
   "notes": {
     "en": [
-      "Interactive tutorial with Show me demos for Straight, L and U kitchens; labeled Undo/Redo and navigation help at the lower left",
-      "Filler option in Door opening, Shop Report name, board thickness presets and custom size, easier countertop and handle selection, cabinet list no longer jumps"
+      "New PRO handles: J profile, G profile, chamfered edge, concealed groove and handleless shutter",
+      "Real door sizes in the cut list, profiles per meter and push latches in the quotation, handle cross-sections in Shop drawings"
     ]
   },
-  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.19.0.rbz",
-  "sha256": "0bfbdfb997e9838be58ed8711864364b4d935af42426f21d3f9fffa0372b7ff3",
-  "size": 654278,
+  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.20.0.rbz",
+  "sha256": "d14eaf0b54c243b14b8e6186691d102940252d53abcaf969787e3389cd97fb87",
+  "size": 663508,
   "page": "https://mak3dplugins.gumroad.com/l/kusina"
 }
