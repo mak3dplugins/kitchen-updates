@@ -1,14 +1,14 @@
 {
-  "version": "1.20.0",
+  "version": "1.22.0",
   "min_sketchup": 22,
   "notes": {
     "en": [
-      "New PRO handles: J profile, G profile, chamfered edge, concealed groove and handleless shutter",
-      "Real door sizes in the cut list, profiles per meter and push latches in the quotation, handle cross-sections in Shop drawings"
+      "Table saw nesting with a rip list, or CNC nesting (choose in Prices). Laminate trim allowance.",
+      "New Drawer + doors base cabinet, PVC board sink cabinet, 25 mm scribe filler at wall ends, and an Installation tab in the Shop Report."
     ]
   },
-  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.20.0.rbz",
-  "sha256": "d14eaf0b54c243b14b8e6186691d102940252d53abcaf969787e3389cd97fb87",
-  "size": 663508,
+  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.22.0.rbz",
+  "sha256": "28a5c9e0b45b415ecc53efa89a0655288779aeaa3825dd215cb56ce8f8ba4c0f",
+  "size": 679707,
   "page": "https://mak3dplugins.gumroad.com/l/kusina"
 }
