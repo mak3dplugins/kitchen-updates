@@ -1,14 +1,14 @@
 {
-  "version": "1.23.3",
+  "version": "1.23.4",
   "min_sketchup": 22,
   "notes": {
     "en": [
-      "LITE now shows the full estimated price of your kitchen in your region's currency. PRO doors sit together in the pieces bar, base pieces under More are PRO, each cabinet can have its own handle, and the upper ends are set apart from the base ends.",
-      "Fixed: L-shaped and U-shaped kitchens did not build in SketchUp 2022 and 2023. New design checks with Fix buttons (hood height, dishwasher near the sink, drawers against a wall, U aisle, counter height), new hoods start 650 mm above the cooktop, and windows taller than the kitchen are found."
+      "LITE: the gas tank (LPG), dishwasher, trash pull-out and no door pieces under More are free again.",
+      "The spice pull-out, oven under the counter, oven tower and blind corner stay PRO."
     ]
   },
-  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.23.3.rbz",
-  "sha256": "27cf8df6cf3341801fbae6f94439c157a38b4a80141726b34c0aaefce26cdeb6",
-  "size": 787406,
+  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.23.4.rbz",
+  "sha256": "71ff2ed00ec2870f32dfe97bf7e1e55597109008f827f99971d0e34d9e72391d",
+  "size": 787433,
   "page": "https://mak3dplugins.gumroad.com/l/kusina"
 }
