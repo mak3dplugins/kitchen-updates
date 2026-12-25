@@ -1,14 +1,14 @@
 {
-  "version": "1.23.0",
+  "version": "1.23.1",
   "min_sketchup": 22,
   "notes": {
     "en": [
-      "Top view, 3 range hood types (hidden, slim, chimney), shopping list by supplier, CNC G-code (Beta)",
-      "Shop Report follows your edits in SketchUp, windows and outlets in the wall, new pieces, cleaner window with tabs"
+      "LITE: see your own kitchen's totals in the Shop Report, and preview PRO styles on your kitchen",
+      "Currency follows your computer's region; small prices no longer turn into 0; CNC G-code (Beta) cuts holes nearest-first"
     ]
   },
-  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.23.0.rbz",
-  "sha256": "9d4c87e8df40c4f29b0307d3e93d4002b9e4dcc2ab9689ed0bc5845c7f47081c",
-  "size": 748519,
+  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.23.1.rbz",
+  "sha256": "85bfce95447c826774e2dcf98ece314185c0cf3eb5ce1cae46b1f189e79f5fe4",
+  "size": 759361,
   "page": "https://mak3dplugins.gumroad.com/l/kusina"
 }
