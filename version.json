@@ -1,14 +1,14 @@
 {
-  "version": "1.23.1",
+  "version": "1.23.2",
   "min_sketchup": 22,
   "notes": {
     "en": [
-      "LITE: see your own kitchen's totals in the Shop Report, and preview PRO styles on your kitchen",
-      "Currency follows your computer's region; small prices no longer turn into 0; CNC G-code (Beta) cuts holes nearest-first"
+      "Windows in your model are found however the opening is made, and the drawing shows the wall behind the kitchen. Uppers at a window, hood, microwave and blind corner included, get shorter and sit above it, in straight, L and U kitchens.",
+      "Align uppers, Equalize and width changes keep L and U corners intact. Smaller pieces bar with a hide button, the new-kitchen message no longer covers the tabs, new kitchens start with a 100 mm backsplash strip, and the LITE Shop Report button opens your kitchen totals."
     ]
   },
-  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.23.1.rbz",
-  "sha256": "85bfce95447c826774e2dcf98ece314185c0cf3eb5ce1cae46b1f189e79f5fe4",
-  "size": 759361,
+  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.23.2.rbz",
+  "sha256": "6b89d7734457ba3267b043149a8c46c54a088845f5e9f91502ff9a5c8ab87ea7",
+  "size": 771790,
   "page": "https://mak3dplugins.gumroad.com/l/kusina"
 }
