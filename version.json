@@ -1,14 +1,14 @@
 {
-  "version": "1.23.2",
+  "version": "1.23.3",
   "min_sketchup": 22,
   "notes": {
     "en": [
-      "Windows in your model are found however the opening is made, and the drawing shows the wall behind the kitchen. Uppers at a window, hood, microwave and blind corner included, get shorter and sit above it, in straight, L and U kitchens.",
-      "Align uppers, Equalize and width changes keep L and U corners intact. Smaller pieces bar with a hide button, the new-kitchen message no longer covers the tabs, new kitchens start with a 100 mm backsplash strip, and the LITE Shop Report button opens your kitchen totals."
+      "LITE now shows the full estimated price of your kitchen in your region's currency. PRO doors sit together in the pieces bar, base pieces under More are PRO, each cabinet can have its own handle, and the upper ends are set apart from the base ends.",
+      "Fixed: L-shaped and U-shaped kitchens did not build in SketchUp 2022 and 2023. New design checks with Fix buttons (hood height, dishwasher near the sink, drawers against a wall, U aisle, counter height), new hoods start 650 mm above the cooktop, and windows taller than the kitchen are found."
     ]
   },
-  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.23.2.rbz",
-  "sha256": "6b89d7734457ba3267b043149a8c46c54a088845f5e9f91502ff9a5c8ab87ea7",
-  "size": 771790,
+  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.23.3.rbz",
+  "sha256": "27cf8df6cf3341801fbae6f94439c157a38b4a80141726b34c0aaefce26cdeb6",
+  "size": 787406,
   "page": "https://mak3dplugins.gumroad.com/l/kusina"
 }
