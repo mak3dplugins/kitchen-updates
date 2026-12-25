@@ -1,14 +1,14 @@
 {
-  "version": "1.22.0",
+  "version": "1.23.0",
   "min_sketchup": 22,
   "notes": {
     "en": [
-      "Table saw nesting with a rip list, or CNC nesting (choose in Prices). Laminate trim allowance.",
-      "New Drawer + doors base cabinet, PVC board sink cabinet, 25 mm scribe filler at wall ends, and an Installation tab in the Shop Report."
+      "Top view, 3 range hood types (hidden, slim, chimney), shopping list by supplier, CNC G-code (Beta)",
+      "Shop Report follows your edits in SketchUp, windows and outlets in the wall, new pieces, cleaner window with tabs"
     ]
   },
-  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.22.0.rbz",
-  "sha256": "28a5c9e0b45b415ecc53efa89a0655288779aeaa3825dd215cb56ce8f8ba4c0f",
-  "size": 679707,
+  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.23.0.rbz",
+  "sha256": "9d4c87e8df40c4f29b0307d3e93d4002b9e4dcc2ab9689ed0bc5845c7f47081c",
+  "size": 748519,
   "page": "https://mak3dplugins.gumroad.com/l/kusina"
 }
