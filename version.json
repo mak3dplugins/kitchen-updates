@@ -1,17 +1,15 @@
 {
-  "version": "1.23.5",
+  "version": "1.23.6",
   "min_sketchup": 22,
   "notes": {
     "en": [
-      "Updates now download from a fast CDN, with GitHub as a backup, so they keep working when many people update at once.",
-      "PRO no longer turns off when the license server is busy; it tries again later."
+      "PRO license: one computer now counts once, whichever SketchUp versions you use on it.",
+      "Activating again on the same computer uses nothing, and a full key no longer loses an activation when it is refused."
     ]
   },
-  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.23.5.rbz",
-  "rbz_mirrors": [
-    "https://cdn.jsdelivr.net/gh/mak3dplugins/kitchen-updates@3b0d5f70dbc80a8868a975399d5a848f2eadcf03/releases/Kusina_v1.23.5.rbz"
-  ],
-  "sha256": "dfe1a7769b83e4c861ed3c36346aa39fe46e3d403df1651d267d68b86cd0b723",
-  "size": 789385,
+  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.23.6.rbz",
+  "rbz_mirrors": [],
+  "sha256": "c6358eb9451b4f4901d1776e86738859687e57701988077b844831c841b1ea01",
+  "size": 792078,
   "page": "https://mak3dplugins.gumroad.com/l/kusina"
 }
