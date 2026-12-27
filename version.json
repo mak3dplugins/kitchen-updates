@@ -1,17 +1,14 @@
 {
-  "version": "1.23.7",
+  "version": "1.23.8",
   "min_sketchup": 22,
   "notes": {
     "en": [
-      "Pantry and oven tower handles sit at a comfortable height: the upper door has its handle at the bottom, near the split.",
-      "A tall door without a split has its handle about 1050 mm from the floor."
+      "Updating from inside Kusina no longer shows SketchUp's extra warning about untrusted extensions, because the update file is checked first."
     ]
   },
-  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.23.7.rbz",
-  "rbz_mirrors": [
-    "https://cdn.jsdelivr.net/gh/mak3dplugins/kitchen-updates@0ae5725b761d06096e2da89bb82f6b217e724d50/releases/Kusina_v1.23.7.rbz"
-  ],
-  "sha256": "815ecb81172b2f2cf9b45de3581607a1f2bd232a2500198098fbdc3992a1fea0",
-  "size": 792904,
+  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.23.8.rbz",
+  "rbz_mirrors": [],
+  "sha256": "b023ea3051b32501d84215ca8117cddaf476e9a0778c3ff10afc193f73c8a93e",
+  "size": 793400,
   "page": "https://mak3dplugins.gumroad.com/l/kusina"
 }
