@@ -15,6 +15,9 @@ info = {
     "min_sketchup": 22,
     "notes": {"en": notes},
     "rbz": f"https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/{name}",
+    # CDN muna (jsDelivr, naka-pin sa git tag na v<version>); GitHub raw ang backup. Itulak ang tag pagkatapos ng commit:
+    #   git tag v<version> && git push -q origin v<version>
+    "rbz_mirrors": [f"https://cdn.jsdelivr.net/gh/mak3dplugins/kitchen-updates@v{ver}/releases/{name}"],
     "sha256": hashlib.sha256(data).hexdigest(),
     "size": len(data),
     "page": "https://mak3dplugins.gumroad.com/l/kusina",

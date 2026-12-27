@@ -1,14 +1,17 @@
 {
-  "version": "1.23.4",
+  "version": "1.23.5",
   "min_sketchup": 22,
   "notes": {
     "en": [
-      "LITE: the gas tank (LPG), dishwasher, trash pull-out and no door pieces under More are free again.",
-      "The spice pull-out, oven under the counter, oven tower and blind corner stay PRO."
+      "Updates now download from a fast CDN, with GitHub as a backup, so they keep working when many people update at once.",
+      "PRO no longer turns off when the license server is busy; it tries again later."
     ]
   },
-  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.23.4.rbz",
-  "sha256": "71ff2ed00ec2870f32dfe97bf7e1e55597109008f827f99971d0e34d9e72391d",
-  "size": 787433,
+  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.23.5.rbz",
+  "rbz_mirrors": [
+    "https://cdn.jsdelivr.net/gh/mak3dplugins/kitchen-updates@v1.23.5/releases/Kusina_v1.23.5.rbz"
+  ],
+  "sha256": "dfe1a7769b83e4c861ed3c36346aa39fe46e3d403df1651d267d68b86cd0b723",
+  "size": 789385,
   "page": "https://mak3dplugins.gumroad.com/l/kusina"
 }
