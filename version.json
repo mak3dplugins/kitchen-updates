@@ -1,17 +1,15 @@
 {
-  "version": "1.23.6",
+  "version": "1.23.7",
   "min_sketchup": 22,
   "notes": {
     "en": [
-      "PRO license: one computer now counts once, whichever SketchUp versions you use on it.",
-      "Activating again on the same computer uses nothing, and a full key no longer loses an activation when it is refused."
+      "Pantry and oven tower handles sit at a comfortable height: the upper door has its handle at the bottom, near the split.",
+      "A tall door without a split has its handle about 1050 mm from the floor."
     ]
   },
-  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.23.6.rbz",
-  "rbz_mirrors": [
-    "https://cdn.jsdelivr.net/gh/mak3dplugins/kitchen-updates@db32c5ad7ae9e7377d1d0bda5446e26edc117180/releases/Kusina_v1.23.6.rbz"
-  ],
-  "sha256": "c6358eb9451b4f4901d1776e86738859687e57701988077b844831c841b1ea01",
-  "size": 792078,
+  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.23.7.rbz",
+  "rbz_mirrors": [],
+  "sha256": "815ecb81172b2f2cf9b45de3581607a1f2bd232a2500198098fbdc3992a1fea0",
+  "size": 792904,
   "page": "https://mak3dplugins.gumroad.com/l/kusina"
 }
