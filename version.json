@@ -1,16 +1,15 @@
 {
-  "version": "1.23.8",
+  "version": "1.24.0",
   "min_sketchup": 22,
   "notes": {
     "en": [
-      "Updating from inside Kusina no longer shows SketchUp's extra warning about untrusted extensions, because the update file is checked first."
+      "Kusina follows your SketchUp units (mm, cm, inches with fractions). Shop Report in your units.",
+      "Drawer bottoms in a groove, 7 mm confirmat, clearer tabs and palette."
     ]
   },
-  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.23.8.rbz",
-  "rbz_mirrors": [
-    "https://cdn.jsdelivr.net/gh/mak3dplugins/kitchen-updates@794ed80a06183b13ef46fd7bcdc5e722a79ce356/releases/Kusina_v1.23.8.rbz"
-  ],
-  "sha256": "b023ea3051b32501d84215ca8117cddaf476e9a0778c3ff10afc193f73c8a93e",
-  "size": 793400,
+  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.24.0.rbz",
+  "rbz_mirrors": [],
+  "sha256": "8ddfe8995121564a60afaae501e0cc4fb00314fe074f80ba90d4a5f8d5b4b094",
+  "size": 811722,
   "page": "https://mak3dplugins.gumroad.com/l/kusina"
 }
