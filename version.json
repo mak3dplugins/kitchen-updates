@@ -1,17 +1,15 @@
 {
-  "version": "1.24.0",
+  "version": "1.24.1",
   "min_sketchup": 22,
   "notes": {
     "en": [
-      "Kusina follows your SketchUp units (mm, cm, inches with fractions). Shop Report in your units.",
-      "Drawer bottoms in a groove, 7 mm confirmat, clearer tabs and palette."
+      "Set where the drawer slide holes go (Settings > Construction) to match your slides.",
+      "New default hardware prices based on IKEA Philippines."
     ]
   },
-  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.24.0.rbz",
-  "rbz_mirrors": [
-    "https://cdn.jsdelivr.net/gh/mak3dplugins/kitchen-updates@4a4d9fc542bb5f3d2dd2f604fc0da836d61c6756/releases/Kusina_v1.24.0.rbz"
-  ],
-  "sha256": "8ddfe8995121564a60afaae501e0cc4fb00314fe074f80ba90d4a5f8d5b4b094",
-  "size": 811722,
+  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.24.1.rbz",
+  "rbz_mirrors": [],
+  "sha256": "93bb7c556dc814895ca3b697429ad89bc8b0fc7efc94aaae209c76ce53f40b2e",
+  "size": 817764,
   "page": "https://mak3dplugins.gumroad.com/l/kusina"
 }
