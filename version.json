@@ -1,17 +1,15 @@
 {
-  "version": "1.24.1",
+  "version": "1.24.2",
   "min_sketchup": 22,
   "notes": {
     "en": [
-      "Set where the drawer slide holes go (Settings > Construction) to match your slides.",
-      "New default hardware prices based on IKEA Philippines."
+      "Report a problem now opens inside SketchUp, no browser needed.",
+      "CNC (Beta) test results are sent from the CNC tab."
     ]
   },
-  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.24.1.rbz",
-  "rbz_mirrors": [
-    "https://cdn.jsdelivr.net/gh/mak3dplugins/kitchen-updates@b1b8005506a056d9bcd242ead9236e6685283a28/releases/Kusina_v1.24.1.rbz"
-  ],
-  "sha256": "93bb7c556dc814895ca3b697429ad89bc8b0fc7efc94aaae209c76ce53f40b2e",
-  "size": 817764,
+  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.24.2.rbz",
+  "rbz_mirrors": [],
+  "sha256": "3645f653b11dc7349ad0af4e6c5a2c47fa80bdc247968c65c32d38984e2cbb36",
+  "size": 836688,
   "page": "https://mak3dplugins.gumroad.com/l/kusina"
 }
