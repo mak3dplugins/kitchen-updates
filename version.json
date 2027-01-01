@@ -1,17 +1,20 @@
 {
-  "version": "1.24.2",
+  "version": "1.25.2",
   "min_sketchup": 22,
   "notes": {
     "en": [
-      "Report a problem now opens inside SketchUp, no browser needed.",
-      "CNC (Beta) test results are sent from the CNC tab."
+      "All cabinet types are now free in LITE (awning, glass and sliding doors stay PRO).",
+      "Microwave above the oven in the oven tower.",
+      "Edit style: change a kitchen style and save it as My style.",
+      "Real stone textures for countertop and backsplash, with new marbles, granites and terrazzo.",
+      "Corrected shop drawings, and a more complete Shop Report. Quotations can be higher than before.",
+      "Drawer and hinge hardware by brand, shown in 3D, plus Shop drawings PDF (PRO).",
+      "Changing the kitchen length now works in one step."
     ]
   },
-  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.24.2.rbz",
-  "rbz_mirrors": [
-    "https://cdn.jsdelivr.net/gh/mak3dplugins/kitchen-updates@31d2c5206ad1a82865e534f2ae4ba69acc8fb068/releases/Kusina_v1.24.2.rbz"
-  ],
-  "sha256": "3645f653b11dc7349ad0af4e6c5a2c47fa80bdc247968c65c32d38984e2cbb36",
-  "size": 836688,
+  "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.25.2.rbz",
+  "rbz_mirrors": [],
+  "sha256": "a6c42ad97841653b7aa414c30659ffc2213832e5426aabd5072484b215a62c4c",
+  "size": 2413782,
   "page": "https://mak3dplugins.gumroad.com/l/kusina"
 }
