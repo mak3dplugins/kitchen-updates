@@ -13,7 +13,9 @@
     ]
   },
   "rbz": "https://raw.githubusercontent.com/mak3dplugins/kitchen-updates/main/releases/Kusina_v1.25.2.rbz",
-  "rbz_mirrors": [],
+  "rbz_mirrors": [
+    "https://cdn.jsdelivr.net/gh/mak3dplugins/kitchen-updates@1aee7c48988df865536ef2e02a7acc96115e4e71/releases/Kusina_v1.25.2.rbz"
+  ],
   "sha256": "a6c42ad97841653b7aa414c30659ffc2213832e5426aabd5072484b215a62c4c",
   "size": 2413782,
   "page": "https://mak3dplugins.gumroad.com/l/kusina"
